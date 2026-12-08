@@ -5,11 +5,15 @@ This manuscript follows up on the analyses published in Kilbo Edlund et al., 202
 
 The main analyses use cross-sectional linear regression to relate 10-year average exposures to estimated glomerular filtration rate, urinary albumin-to-creatinine ratio, and urinary and plasma biomarkers of kidney damage.
 
+
 DATA SOURCE
+
 Participant data come from the Swedish CArdioPulmonary bioImage Study (SCAPIS). See the SCAPIS data access instructions for details on applying for access.
 https://www.scapis.se/
 
+
 R SCRIPTS
+
 01_data retrieval and cleaning.R
 Imports, cleans, and links SCAPIS participant, biomarker, and residential exposure data to prepare the analysis datasets.
 
